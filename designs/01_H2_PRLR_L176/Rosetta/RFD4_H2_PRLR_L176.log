@@ -1,0 +1,99 @@
+********  (C) Copyright Rosetta Commons Member Institutions.  ***************
+* Use of Rosetta for commercial purposes may require purchase of a license. *
+********  See LICENSE.md or email license@uw.edu for more details. **********
+core.init: Checking for fconfig files in pwd and ./rosetta/flags 
+core.init.score_function_corrections: [ WARNING ] Flag -beta_nov16 is set but either -weights are also specified or this is being used with the genpot score function.  Not changing input weights file!
+core.init: Rosetta version: 2026.03+HEAD.5e498f1409 5e498f1409c68ade56c8ce5842bf79e1b02e8db4 git@github.com:RosettaCommons/rosetta.git 2026-01-13T13:24:11
+core.init: Rosetta extras: [cxx11thread, serialization]
+core.init: command: /cto_labs/yaoziying/design_tools/interface_analyzer_official/bin/InterfaceAnalyzer -database /cto_labs/yaoziying/design_tools/interface_analyzer_official/database @prlr.flags -s pdb/RFD4_H2_PRLR_L176.pdb -out:file:score_only scores/.RFD4_H2_PRLR_L176.r71OVZ/result.sc
+basic.random.init_random_generator: Constant seed mode, seed=20261109 seed_offset=0 real_seed=20261109 thread_index=0
+basic.random.init_random_generator: RandomGenerator:init: Normal mode, seed=20261109 RG_type=mt19937
+protocols.jd2.PDBJobInputter: Instantiate PDBJobInputter
+protocols.jd2.PDBJobInputter: PDBJobInputter::fill_jobs
+protocols.jd2.PDBJobInputter: pushed pdb/RFD4_H2_PRLR_L176.pdb nstruct index 1
+protocols.evaluation.ChiWellRmsdEvaluatorCreator: Evaluation Creator active ... 
+core.scoring.ScoreFunctionFactory: SCOREFUNCTION: beta_nov16
+core.scoring.etable: Starting energy table calculation
+core.scoring.etable: smooth_etable: changing atr/rep split to bottom of energy well
+core.scoring.etable: smooth_etable: spline smoothing lj etables (maxdis = 6)
+core.scoring.etable: smooth_etable: spline smoothing solvation etables (max_dis = 6)
+core.scoring.etable: Finished calculating energy tables.
+basic.io.database: Database file opened: scoring/score_functions/hbonds/ref2015_params/HBPoly1D.csv
+basic.io.database: Database file opened: scoring/score_functions/hbonds/ref2015_params/HBFadeIntervals.csv
+basic.io.database: Database file opened: scoring/score_functions/hbonds/ref2015_params/HBEval.csv
+basic.io.database: Database file opened: scoring/score_functions/hbonds/ref2015_params/DonStrength.csv
+basic.io.database: Database file opened: scoring/score_functions/hbonds/ref2015_params/AccStrength.csv
+core.chemical.GlobalResidueTypeSet: Finished initializing fa_standard residue type set.  Created 985 residue types
+core.chemical.GlobalResidueTypeSet: Total time to initialize 1.46561 seconds.
+basic.io.database: Database file opened: scoring/score_functions/rama/fd_beta_nov2016/all.ramaProb
+basic.io.database: Database file opened: scoring/score_functions/rama/fd_beta_nov2016/prepro.ramaProb
+basic.io.database: Database file opened: scoring/score_functions/omega/omega_ppdep.all.txt
+basic.io.database: Database file opened: scoring/score_functions/omega/omega_ppdep.gly.txt
+basic.io.database: Database file opened: scoring/score_functions/omega/omega_ppdep.pro.txt
+basic.io.database: Database file opened: scoring/score_functions/omega/omega_ppdep.valile.txt
+basic.io.database: Database file opened: scoring/score_functions/P_AA_pp/P_AA
+basic.io.database: Database file opened: scoring/score_functions/P_AA_pp/P_AA_n
+core.scoring.P_AA: shapovalov_lib::shap_p_aa_pp_smooth_level of 1( aka low_smooth ) got activated.
+basic.io.database: Database file opened: scoring/score_functions/P_AA_pp/shapovalov/10deg/kappa131/a20.prop
+basic.io.database: Database file opened: scoring/score_functions/bondlength_bondangle/hydroxyl_torsion_preference.txt
+protocols.jd2.PDBJobInputter: PDBJobInputter::pose_from_job
+protocols.jd2.PDBJobInputter: filling pose from PDB pdb/RFD4_H2_PRLR_L176.pdb
+core.import_pose.import_pose: File 'pdb/RFD4_H2_PRLR_L176.pdb' automatically determined to be of type PDB from contents.
+core.conformation.Conformation: [ WARNING ] missing heavyatom:  OXT on residue ASP:CtermProteinFull 210
+core.conformation.Conformation: [ WARNING ] missing heavyatom:  OXT on residue LEU:CtermProteinFull 386
+core.conformation.Conformation: Found disulfide between residues 12 22
+core.conformation.Conformation: Found disulfide between residues 51 62
+core.scoring.ScoreFunctionFactory: SCOREFUNCTION: beta_nov16
+apps.public.analysis.InterfaceAnalyzer: Computing interface between two chains in pose
+protocols.analysis.InterfaceAnalyzerMover: Using normal constructor
+protocols.analysis.InterfaceAnalyzerMover: Making an interface set with default calculator.
+basic.io.database: Database file opened: scoring/score_functions/elec_cp_reps.dat
+core.scoring.elec.util: Read 40 countpair representative atoms
+core.pack.dunbrack.RotamerLibrary: shapovalov_lib_fixes_enable option is true.
+core.pack.dunbrack.RotamerLibrary: Binary rotamer library selected: /cto_labs/yaoziying/design_tools/interface_analyzer_official/database/rotamer/beta_nov2016/Dunbrack10.lib.bin
+core.pack.dunbrack.RotamerLibrary: Using Dunbrack library binary file '/cto_labs/yaoziying/design_tools/interface_analyzer_official/database/rotamer/beta_nov2016/Dunbrack10.lib.bin'.
+core.pack.dunbrack.RotamerLibrary: Dunbrack 2010 library took 0.272371 seconds to load from binary
+protocols.analysis.InterfaceAnalyzerMover: Detecting disulfides in the separated pose.
+core.conformation.Conformation: Found disulfide between residues 12 22
+core.conformation.Conformation: Found disulfide between residues 51 62
+protocols.analysis.InterfaceAnalyzerMover: Calculating dSASA
+protocols.analysis.InterfaceAnalyzerMover: Calculating per-res dSASA data
+core.pack.task: Packer task: initialize from command line() 
+core.pack.pack_rotamers: built 1517 rotamers at 90 positions.
+core.pack.pack_rotamers: Requesting all available threads for interaction graph computation.
+core.pack.interaction_graph.interaction_graph_factory: Instantiating DensePDInteractionGraph
+basic.thread_manager.RosettaThreadManager: Creating a thread pool of 1 threads.
+basic.thread_manager.RosettaThreadPool: Launched 0 new threads.
+core.pack.rotamer_set.RotamerSets: Completed interaction graph pre-calculation in 1 available threads (1 had been requested).
+core.pack.task: Packer task: initialize from command line() 
+core.pack.pack_rotamers: built 1490 rotamers at 90 positions.
+core.pack.pack_rotamers: Requesting all available threads for interaction graph computation.
+core.pack.interaction_graph.interaction_graph_factory: Instantiating DensePDInteractionGraph
+core.pack.rotamer_set.RotamerSets: Completed interaction graph pre-calculation in 1 available threads (1 had been requested).
+protocols.analysis.InterfaceAnalyzerMover: included_nres: 386
+protocols.analysis.InterfaceAnalyzerMover: Making hbond ScoreFunction with bb-bb energy method options
+core.scoring.ScoreFunctionFactory: SCOREFUNCTION: beta_nov16
+protocols.analysis.InterfaceAnalyzerMover: Computing interface packstats.
+protocols.analysis.InterfaceAnalyzerMover: Total: 386 PackScoresTotal: 386
+protocols.analysis.InterfaceAnalyzerMover: Computing delta unsat polar residues...
+basic.io.database: Database file opened: scoring/score_functions/hbonds/sp2_elec_params/HBPoly1D.csv
+basic.io.database: Database file opened: scoring/score_functions/hbonds/sp2_elec_params/HBFadeIntervals.csv
+basic.io.database: Database file opened: scoring/score_functions/hbonds/sp2_elec_params/HBEval.csv
+basic.io.database: Database file opened: scoring/score_functions/sc/sc_radii.lib
+protocols.analysis.InterfaceAnalyzerMover: Computing Shape Complementarity Score...
+protocols.analysis.InterfaceAnalyzerMover: Upstream chain(s) numbers: 1, 
+protocols.analysis.InterfaceAnalyzerMover: Downstream chain(s) numbers: 2, 
+protocols.jd2.JobDistributor: RFD4_H2_PRLR_L176_0001 reported success in 216 seconds
+protocols.jd2.JobDistributor: no more batches to process... 
+protocols.jd2.JobDistributor: 1 jobs considered, 1 jobs attempted in 216 seconds
+protocols.jd2.JobDistributor: [ WARNING ] The following options have been set, but have not yet been used:
+	-interface A_B
+
+basic.citation_manager.CitationManager: 
+The following UNPUBLISHED Rosetta modules were used during this run of Rosetta.  Their authors should be included in the author list when this work is published:
+
+RosettaThreadManager Singleton's author(s):
+Vikram K. Mulligan, Systems Biology, Center for Computational Biology, Flatiron Institute [vmulligan@flatironinstitute.org]
+
+
+apps.public.analysis.InterfaceAnalyzer: ************************d**o**n**e**************************************

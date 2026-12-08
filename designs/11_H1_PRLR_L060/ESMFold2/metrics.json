@@ -1,0 +1,14 @@
+{
+  "design": "PRLR_L060",
+  "length": 60,
+  "sequence": "SVEEWEREYLETFTLDELLHLKEVMEREFEVGRELGKVDEETEECYHKKMNLLNEVINEK",
+  "PRLR_chain": "A",
+  "binder_chain": "B",
+  "binder_pLDDT_100": 89.11699652671814,
+  "PRLR_pLDDT_100": 88.9431893825531,
+  "ipTM": 0.913644015789032,
+  "ipTM_AB": 0.7742828130722046,
+  "ipTM_BA": 0.913644015789032,
+  "ipSAE_max_10_15": 0.723542,
+  "structure": "output/PRLR_L060/prediction.cif"
+}

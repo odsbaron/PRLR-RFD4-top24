@@ -1,0 +1,3 @@
+SEQUENCE: 
+SCORE: total_score complex_normalized           dG_cross dG_cross/dSASAx100 dG_separated dG_separated/dSASAx100 dSASA_hphobic dSASA_int dSASA_polar delta_unsatHbonds hbond_E_fraction hbonds_int   nres_all   nres_int   packstat per_residue_energy_int               sc_value side1_normalized side1_score side2_normalized side2_score description 
+SCORE:       0.000             -1.344            -38.233             -2.309      -14.546                 -0.878       938.497  1656.105     717.608            13.000            0.229      4.000    397.000     65.000      0.691                 -1.524                  0.663           -0.435     -13.933           -2.580     -85.131 RFD4_H2_PRLR_L187_0001

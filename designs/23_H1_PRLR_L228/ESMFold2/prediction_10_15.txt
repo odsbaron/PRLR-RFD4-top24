@@ -1,0 +1,6 @@
+
+Chn1 Chn2  PAE Dist  Type   ipSAE    ipSAE_d0chn ipSAE_d0dom  ipTM_af  ipTM_d0chn     pDockQ     pDockQ2    LIS       n0res  n0chn  n0dom   d0res   d0chn   d0dom  nres1   nres2   dist1   dist2  Model
+A    B     10   15   asym  0.800139    0.874716    0.873048    0.000    0.874716      0.0183     0.0073     0.5751     228    438    430    5.61    7.51    7.45    202     228     138     120   prediction
+B    A     10   15   asym  0.722729    0.826305    0.825790    0.000    0.823825      0.0183     0.0073     0.5344     209    438    436    5.38    7.51    7.49    227     209     125     123   prediction
+A    B     10   15   max   0.800139    0.874716    0.873048    0.000    0.874716      0.0183     0.0073     0.5548     228    438    430    5.61    7.51    7.45    209     228     138     125   prediction
+

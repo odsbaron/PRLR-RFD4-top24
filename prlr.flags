@@ -1,0 +1,11 @@
+-interface A_B
+-corrections:beta_nov16 true
+-score:weights beta_nov16
+-pack_input true
+-pack_separated true
+-compute_packstat true
+-compute_interface_sc true
+-packstat:oversample 100
+-constant_seed
+-jran 20261109
+-tracer_data_print false
