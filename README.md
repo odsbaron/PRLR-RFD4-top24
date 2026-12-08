@@ -1,5 +1,7 @@
 # PRLR 胞外区 minibinder 候选序列及计算依据
 
+[人 PRLR 胞外区 minibinder 设计方案](docs/PRLR-minibinder-design.md)
+
 本包收录 24 个优先验证的 RFD4 设计。序列表和 FASTA 使用相同的唯一名称，例如 01_H2_PRLR_L176 表示综合排名第 1、hotspot 2、设计长度 176 aa。按此名称打开 designs 下的同名目录即可追溯原始结构和分数。所有结合与置信度指标来自计算；实验结合、亲和力和糖基化环境下的表现仍待测定。
 
 ## 序列来源与复折叠
@@ -18,4 +20,4 @@ ranking_62.csv 保留全部 62 个候选的指标及最终名次。按每项指�
 
 ## 复核路径
 
-从 Excel 或 FASTA 选取一个 ID，在同名目录的 metrics.json 查验序列和置信度，在双向 ipSAE 表查验界面最小值，在 Rosetta 原生评分和 PLIP 报告查验界面质量与热点接触。SHA256SUMS.txt 提供包内各文件的 SHA-256 摘要，可在解包目录运行 shasum -a 256 -c SHA256SUMS.txt 校验。
+从 Excel 或 FASTA 选取一个 ID，在同名目录的 metrics.json 查验序列和置信度，在双向 ipSAE 表查验界面最小值，在 Rosetta 原生评分和 PLIP 报告查验界面质量与热点接触。在仓库根目录运行 `shasum -a 256 -c SHA256SUMS.txt` 可校验清单中的文件。
